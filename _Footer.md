@@ -1,1 +1,0 @@
-You can find the technical document for this project on the right ->
