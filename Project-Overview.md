@@ -1,5 +1,3 @@
-# Project Overview
-
 ## Introduction
 
 ### Purpose of the project
